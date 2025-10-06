@@ -1,0 +1,13 @@
+apiVersion: v1
+entries:
+  nodejs-app:
+  - apiVersion: v2
+    appVersion: "1.0"
+    created: "2025-10-06T09:22:31.625016192Z"
+    description: A Helm chart for Node.js app
+    digest: 052edc0dc6b00bdc46ad63a8c81bd09d63080df3d78ad737264c08377d8ba20b
+    name: nodejs-app
+    urls:
+    - https://nikitathakre14.github.io/my-helm-chart/charts/nodejs-app-0.1.0.tgz
+    version: 0.1.0
+generated: "2025-10-06T09:22:31.624682443Z"
